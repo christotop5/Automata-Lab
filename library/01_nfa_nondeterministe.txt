@@ -1,0 +1,14 @@
+# AFN non-deterministe — figure 3.8 du cours INF342
+# Deux chemins possibles des la lecture de 'a' depuis q0
+name: AFN_NonDeterministe
+type: NFA
+
+state: q0 1 0
+state: q1 0 0
+state: q2 0 0
+state: q3 0 1
+
+trans: q0 q1 a
+trans: q0 q2 a
+trans: q1 q3 a
+trans: q2 q1 a

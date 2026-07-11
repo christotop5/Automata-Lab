@@ -1,0 +1,39 @@
+# ============================================================
+#  FORMAT DES FICHIERS AUTOMATES — Automata Lab
+# ============================================================
+#
+# Chaque automate est un fichier .txt autonome.
+# Placez vos fichiers dans le dossier library/ puis rechargez
+# via le menu (option 2) ou modifiez library.c pour les lister.
+#
+# SYNTAXE (une directive par ligne, # = commentaire)
+# ------------------------------------------------------------
+#
+# name: NomAffichage          # optionnel — nom de l'automate
+# type: NFA | DFA | epsilon   # type de l'automate
+#
+# state: <nom> <initial> <final>
+#   - initial : 1 = etat initial, 0 sinon
+#   - final   : 1 = etat final,   0 sinon
+#
+# trans: <source> <destination> <symbole>
+#   - symbole : une lettre (a, b, 0, 1...)
+#   - epsilon, eps ou e pour une transition spontanee
+#
+# EXEMPLE MINIMAL
+# ------------------------------------------------------------
+# name: MonAutomate
+# type: NFA
+#
+# state: q0 1 0
+# state: q1 0 1
+# trans: q0 q1 a
+#
+# CONSEILS
+# ------------------------------------------------------------
+# - Declarez tous les etats AVANT les transitions
+# - Un seul etat initial (1) par automate
+# - Pour un AFD : au plus une transition par (etat, symbole)
+# - Sauvegardez sous library/mon_automate.txt
+#
+# ============================================================

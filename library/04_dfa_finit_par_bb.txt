@@ -1,0 +1,19 @@
+# AFD — mots sur {a,b} se terminant par bb
+# Expression reguliere equivalente : (a+b)*bb
+# Automate deterministe et complet (une seule transition par symbole et par etat)
+#   q0 : aucun b final vu    (initial)
+#   q1 : un b final vu
+#   q2 : au moins deux b finaux vus  (etat acceptant)
+name: AFD_FinitPar_bb
+type: DFA
+
+state: q0 1 0
+state: q1 0 0
+state: q2 0 1
+
+trans: q0 q0 a
+trans: q0 q1 b
+trans: q1 q0 a
+trans: q1 q2 b
+trans: q2 q0 a
+trans: q2 q2 b

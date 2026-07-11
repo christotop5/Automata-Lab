@@ -1,0 +1,8 @@
+# type: NFA
+# Exemple: automate non-deterministe simple
+state: q0 1 0
+state: q1 0 0
+state: q2 0 1
+trans: q0 q0 a
+trans: q0 q1 a
+trans: q1 q2 b

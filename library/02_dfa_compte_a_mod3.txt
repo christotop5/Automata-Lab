@@ -1,0 +1,15 @@
+# AFD — compte le nombre de 'a' modulo 3
+# Etat final = nombre de 'a' divisible par 3 (figure 3.3 cours)
+name: AFD_CompteA_Mod3
+type: DFA
+
+state: q0 1 1
+state: q1 0 0
+state: q2 0 0
+
+trans: q0 q1 a
+trans: q1 q2 a
+trans: q2 q0 a
+trans: q0 q0 b
+trans: q1 q1 b
+trans: q2 q2 b

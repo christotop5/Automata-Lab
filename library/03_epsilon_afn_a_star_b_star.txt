@@ -1,0 +1,16 @@
+# epsilon-AFN — langage a*b* (figure 3.11 du cours)
+# Boucles sur 'a' puis 'b' avec transitions spontanees
+name: EpsilonAFN_a_star_b_star
+type: epsilon
+
+state: q0 1 0
+state: q1 0 0
+state: q2 0 0
+state: q3 0 1
+
+trans: q0 q1 a
+trans: q1 q1 a
+trans: q0 q2 epsilon
+trans: q1 q2 epsilon
+trans: q2 q3 b
+trans: q3 q3 b
